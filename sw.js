@@ -2,7 +2,7 @@
 // Pages: network first (always fresh when online), cached copy when offline.
 // Static files: cached copy first, refreshed in the background.
 // Supabase and other API calls are never cached.
-const CACHE = "fsit-v1";
+const CACHE = "fsit-v2";
 const SHELL = ["./", "index.html", "helpdesk.html", "helpdesk.css", "helpdesk.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
 
