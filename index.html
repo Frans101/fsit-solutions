@@ -2,6 +2,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>FS IT Solutions | Technology that works</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#050B1F">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FS IT">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#050B1F;--ink:#EAF1FF;--mute:#9DB0D8;--blue:#1E6BFF;--gold:#FFC61A;--ice:#BFE6FF;--line:rgba(160,190,255,.2);--glass:rgba(8,18,48,.62);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
@@ -227,4 +235,6 @@ function frame(ms){requestAnimationFrame(frame);
  R.setRenderTarget(rt);R.setClearColor(0x050b1f,1);R.clear();R.render(scene,cam);R.setRenderTarget(null);R.render(qs,qc)}
 requestAnimationFrame(frame);
 })();
-</script></body></html>
+</script>
+<script>if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
+</body></html>
