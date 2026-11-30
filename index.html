@@ -248,7 +248,7 @@ addEventListener('appinstalled',function(){b.classList.remove('show');dp=null});
 function steps(){var u=location.href.split('?')[0];
 if(inapp)return['This page opened inside another app. Tap the <b>\u22EE</b> or <b>\u2026</b> menu and choose <b>Open in Chrome</b> (or <b>Open in browser</b>).','Then tap <b>Install app</b> again.'];
 if(ios)return['Tap the <b>Share</b> button (the square with an arrow) at the bottom of Safari.','Scroll down and tap <b>Add to Home Screen</b>.','Tap <b>Add</b>.'];
-return['Tap the <b>\u22EE</b> menu at the top right of Chrome.','Tap <b>Install app</b> or <b>Add to Home screen</b>.','Tap <b>Install</b>.'];}
+if(navigator.brave)return['Tap the <b>\u22EE</b> menu in Brave (bottom right or top right of the screen).','Tap <b>Add to Home screen</b> or <b>Install app</b>.','Tap <b>Install</b> or <b>Add</b>.'];return['Tap the <b>\u22EE</b> menu at the top right of your browser.','Tap <b>Install app</b> or <b>Add to Home screen</b>.','Tap <b>Install</b>.'];}
 b.onclick=function(){if(dp){dp.prompt();dp.userChoice.then(function(){dp=null});return}st.innerHTML=steps().map(function(x){return'<li>'+x+'</li>'}).join('');h.classList.add('show')};
 document.getElementById('ihc').onclick=function(){h.classList.remove('show')};h.onclick=function(e){if(e.target===h)h.classList.remove('show')};})();</script>
 <script>if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
