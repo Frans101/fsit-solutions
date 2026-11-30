@@ -65,3 +65,5 @@ async function loadTickets(){
 }
 $("refreshBtn").addEventListener("click",loadTickets);
 $("logoutBtn").addEventListener("click",()=>{token=null;$("dashboard").hidden=true;$("loginForm").hidden=false;$("ticketRows").replaceChildren();$("loginResult").textContent="Signed out.";});
+
+if("serviceWorker" in navigator){addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})})}
